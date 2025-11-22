@@ -1,0 +1,118 @@
+###############################################################################
+# Ravenity AI - Git Ignore
+# Tailored for Coral TPU development, Python ML, and embedded flight projects.
+###############################################################################
+
+# ---------------------------------------------------------------------------
+# Python bytecode / cache
+# ---------------------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pye
+
+# ---------------------------------------------------------------------------
+# Virtual environments (never commit)
+# ---------------------------------------------------------------------------
+venv/
+env/
+*.venv/
+.coravenv/
+coral_3.9/
+*/venv/
+*/env/
+
+# ---------------------------------------------------------------------------
+# Edge TPU compiled artifacts (never portable)
+# ---------------------------------------------------------------------------
+models/*_edgetpu.tflite
+
+# ---------------------------------------------------------------------------
+# Models & large binaries
+# You may commit small .tflite models; but protect large or generated ones.
+# ---------------------------------------------------------------------------
+models/*.tar.gz
+models/*.zip
+models/*.bin
+models/*.pb
+models/*.onnx
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Raw datasets should NEVER be in the repo
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.npy
+*.npz
+*.csv
+
+# ---------------------------------------------------------------------------
+# Video / test captures (keep repo light)
+# ---------------------------------------------------------------------------
+videos/
+*.mp4
+*.avi
+*.mov
+
+# ---------------------------------------------------------------------------
+# Logs / telemetry outputs / notebooks
+# ---------------------------------------------------------------------------
+logs/
+*.log
+*.csv
+*.jsonl
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# macOS & IDE junk files
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# ---------------------------------------------------------------------------
+# Temporary / cache directories
+# ---------------------------------------------------------------------------
+tmp/
+temp/
+output/
+cache/
+*.cache
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# ---------------------------------------------------------------------------
+# Coral SDK / pycoral repos should be OUTSIDE the repo entirely, but if someone
+# ever drops them inside ravenity_ai/ by accident, ensure they’re ignored.
+# ---------------------------------------------------------------------------
+pycoral/
+pycoral_repo/
+edgetpu_runtime/
+coral_sdk/
+coral_test_data/
+test_data/
+test_data_repo/
+
+###############################################################################
+# END
+###############################################################################
+
