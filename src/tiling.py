@@ -6,7 +6,7 @@ import numpy as np
 
 
 def generate_tiles(image: np.ndarray,
-                   tile_size: int = 512,
+                   tile_size: int = 640,
                    overlap: float = 0.2):
     """
     Yield (tile_image, (x, y, w, h)) in original image coordinates.

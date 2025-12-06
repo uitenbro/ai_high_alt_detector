@@ -1,0 +1,240 @@
+item {
+  name: 'Fixed-wing Aircraft'
+  id: 11
+}
+item {
+  name: 'Small Aircraft'
+  id: 12
+}
+item {
+  name: 'Cargo Plane'
+  id: 13
+}
+item {
+  name: 'Helicopter'
+  id: 15
+}
+item {
+  name: 'Passenger Vehicle'
+  id: 17
+}
+item {
+  name: 'Small Car'
+  id: 18
+}
+item {
+  name: 'Bus'
+  id: 19
+}
+item {
+  name: 'Pickup Truck'
+  id: 20
+}
+item {
+  name: 'Utility Truck'
+  id: 21
+}
+item {
+  name: 'Truck'
+  id: 23
+}
+item {
+  name: 'Cargo Truck'
+  id: 24
+}
+item {
+  name: 'Truck w/Box'
+  id: 25
+}
+item {
+  name: 'Truck Tractor'
+  id: 26
+}
+item {
+  name: 'Trailer'
+  id: 27
+}
+item {
+  name: 'Truck w/Flatbed'
+  id: 28
+}
+item {
+  name: 'Truck w/Liquid'
+  id: 29
+}
+item {
+  name: 'Crane Truck'
+  id: 32
+}
+item {
+  name: 'Railway Vehicle'
+  id: 33
+}
+item {
+  name: 'Passenger Car'
+  id: 34
+}
+item {
+  name: 'Cargo Car'
+  id: 35
+}
+item {
+  name: 'Flat Car'
+  id: 36
+}
+item {
+  name: 'Tank car'
+  id: 37
+}
+item {
+  name: 'Locomotive'
+  id: 38
+}
+item {
+  name: 'Maritime Vessel'
+  id: 40
+}
+item {
+  name: 'Motorboat'
+  id: 41
+}
+item {
+  name: 'Sailboat'
+  id: 42
+}
+item {
+  name: 'Tugboat'
+  id: 44
+}
+item {
+  name: 'Barge'
+  id: 45
+}
+item {
+  name: 'Fishing Vessel'
+  id: 47
+}
+item {
+  name: 'Ferry'
+  id: 49
+}
+item {
+  name: 'Yacht'
+  id: 50
+}
+item {
+  name: 'Container Ship'
+  id: 51
+}
+item {
+  name: 'Oil Tanker'
+  id: 52
+}
+item {
+  name: 'Engineering Vehicle'
+  id: 53
+}
+item {
+  name: 'Tower crane'
+  id: 54
+}
+item {
+  name: 'Container Crane'
+  id: 55
+}
+item {
+  name: 'Reach Stacker'
+  id: 56
+}
+item {
+  name: 'Straddle Carrier'
+  id: 57
+}
+item {
+  name: 'Mobile Crane'
+  id: 59
+}
+item {
+  name: 'Dump Truck'
+  id: 60
+}
+item {
+  name: 'Haul Truck'
+  id: 61
+}
+item {
+  name: 'Scraper/Tractor'
+  id: 62
+}
+item {
+  name: 'Front loader/Bulldozer'
+  id: 63
+}
+item {
+  name: 'Excavator'
+  id: 64
+}
+item {
+  name: 'Cement Mixer'
+  id: 65
+}
+item {
+  name: 'Ground Grader'
+  id: 66
+}
+item {
+  name: 'Hut/Tent'
+  id: 71
+}
+item {
+  name: 'Shed'
+  id: 72
+}
+item {
+  name: 'Building'
+  id: 73
+}
+item {
+  name: 'Aircraft Hangar'
+  id: 74
+}
+item {
+  name: 'Damaged Building'
+  id: 76
+}
+item {
+  name: 'Facility'
+  id: 77
+}
+item {
+  name: 'Construction Site'
+  id: 79
+}
+item {
+  name: 'Vehicle Lot'
+  id: 83
+}
+item {
+  name: 'Helipad'
+  id: 84
+}
+item {
+  name: 'Storage Tank'
+  id: 86
+}
+item {
+  name: 'Shipping container lot'
+  id: 89
+}
+item {
+  name: 'Shipping Container'
+  id: 91
+}
+item {
+  name: 'Pylon'
+  id: 93
+}
+item {
+  name: 'Tower'
+  id: 94
+}
