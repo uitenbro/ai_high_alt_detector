@@ -101,7 +101,7 @@ def main():
     parser.add_argument(
         "--min_objects",
         type=int,
-        default=0,
+        default=0, # set --min_objects 1. It does exactly what our filter_records.py script does, but cleaner
         help="Minimum number of objects per tile; 0 keeps all tiles"
     )
     parser.add_argument(
